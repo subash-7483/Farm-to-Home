@@ -1,0 +1,90 @@
+[
+  {
+    "id": 0,
+    "productName": "Alphonso Mango",
+    "image": "🥭",
+    "from": "Ratnagiri, Maharashtra",
+    "nutrients": "Vitamin A, Vitamin C",
+    "quantity": "6 🥭",
+    "price": "12.00",
+    "organic": true,
+    "description": "Known as the king of mangoes, Alphonso mangoes are prized for their rich flavor, sweetness, and smooth, non-fibrous pulp. They are widely exported and loved across the world."
+  },
+  {
+    "id": 1,
+    "productName": "Nagpur Oranges",
+    "image": "🍊",
+    "from": "Nagpur, Maharashtra",
+    "nutrients": "Vitamin C, Fiber",
+    "quantity": "12 🍊",
+    "price": "8.00",
+    "organic": false,
+    "description": "Nagpur oranges are famous for their juicy, tangy-sweet flavor and are among the most popular citrus fruits in India."
+  },
+  {
+    "id": 2,
+    "productName": "Indian Guava",
+    "image": "🍐",
+    "from": "Allahabad, Uttar Pradesh",
+    "nutrients": "Vitamin C, Dietary Fiber",
+    "quantity": "5 🍐",
+    "price": "4.50",
+    "organic": true,
+    "description": "Indian guavas are fragrant tropical fruits with sweet and slightly tangy pulp, rich in Vitamin C and antioxidants."
+  },
+  {
+    "id": 3,
+    "productName": "Lychee",
+    "image": "🍒",
+    "from": "Muzaffarpur, Bihar",
+    "nutrients": "Vitamin C, Copper",
+    "quantity": "20 🍒",
+    "price": "10.00",
+    "organic": true,
+    "description": "Lychee is a sweet and aromatic fruit with translucent white flesh, highly loved in summer and rich in Vitamin C."
+  },
+  {
+    "id": 4,
+    "productName": "Custard Apple",
+    "image": "🍏",
+    "from": "Madhya Pradesh",
+    "nutrients": "Vitamin B6, Potassium",
+    "quantity": "6 🍏",
+    "price": "7.00",
+    "organic": false,
+    "description": "Custard apples are creamy, sweet fruits with a soft texture, often enjoyed fresh or in milkshakes."
+  },
+  {
+    "id": 5,
+    "productName": "Jamun (Black Plum)",
+    "image": "🫐",
+    "from": "Uttar Pradesh",
+    "nutrients": "Iron, Vitamin C",
+    "quantity": "200g",
+    "price": "5.00",
+    "organic": true,
+    "description": "Jamun is a deep purple, tangy fruit known for its unique taste and health benefits, especially for digestion and diabetes control."
+  },
+  {
+    "id": 6,
+    "productName": "Pomegranate",
+    "image": "🍎",
+    "from": "Solapur, Maharashtra",
+    "nutrients": "Antioxidants, Vitamin C",
+    "quantity": "4 🍎",
+    "price": "9.00",
+    "organic": true,
+    "description": "Pomegranates are jewel-like fruits filled with juicy red arils, loved for their refreshing taste and health benefits."
+  },
+  {
+    "id": 7,
+    "productName": "Banana (Robusta)",
+    "image": "🍌",
+    "from": "Kerala",
+    "nutrients": "Potassium, Vitamin B6",
+    "quantity": "12 🍌",
+    "price": "3.00",
+    "organic": false,
+    "description": "Bananas are India’s most widely consumed fruit, providing instant energy and packed with potassium and fiber."
+  }
+]
